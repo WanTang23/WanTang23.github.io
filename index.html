@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Personal academic portfolio: education, skills, projects and contact information." />
+  <title>Your Name | Personal Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body id="top">
+
+  <!-- ===== Header / navigation ===== -->
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <!-- TODO: replace the initials with your own -->
+      <a class="nav__brand" href="#top">YN</a>
+
+      <button class="nav__toggle" type="button"
+              aria-expanded="false" aria-controls="nav-menu" aria-label="Toggle navigation">
+        <span class="nav__bar"></span>
+        <span class="nav__bar"></span>
+        <span class="nav__bar"></span>
+      </button>
+
+      <ul class="nav__menu" id="nav-menu">
+        <li><a href="#about">About</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ===== Hero ===== -->
+    <section class="hero">
+      <div class="container hero__inner">
+        <div class="hero__avatar" aria-hidden="true">YN</div>
+        <div class="hero__text">
+          <!-- TODO: replace name, programme and the one-line summary -->
+          <p class="hero__kicker">BSc Student · Networking and Distributed Computing</p>
+          <h1 class="hero__title">Your Name</h1>
+          <p class="hero__lead">
+            I build small, well-tested systems: socket programs, distributed data
+            pipelines and machine learning workflows. This page collects what I am
+            studying and what I have built so far.
+          </p>
+          <p class="hero__actions">
+            <a class="btn btn--primary" href="#projects">View projects</a>
+            <a class="btn btn--ghost" href="#contact">Get in touch</a>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== About ===== -->
+    <section id="about" class="section">
+      <div class="container">
+        <p class="section__kicker">01</p>
+        <h2 class="section__title">About</h2>
+        <div class="about">
+          <p>
+            <!-- TODO: rewrite this paragraph in your own words -->
+            I am an undergraduate student interested in how data moves across a
+            network and how large computations are split across machines. My current
+            work focuses on TCP/UDP behaviour, the MapReduce model, and practical
+            machine learning with Apache Spark.
+          </p>
+          <ul class="facts">
+            <li><span class="facts__label">Programme</span> BSc, Year 3</li>
+            <li><span class="facts__label">Location</span> Suzhou, China</li>
+            <li><span class="facts__label">Focus</span> Networks · Distributed Computing</li>
+            <li><span class="facts__label">Languages</span> Python, Java, SQL</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Education ===== -->
+    <section id="education" class="section section--alt">
+      <div class="container">
+        <p class="section__kicker">02</p>
+        <h2 class="section__title">Education</h2>
+        <ol class="timeline">
+          <li class="timeline__item">
+            <p class="timeline__period">2023 — Present</p>
+            <h3 class="timeline__heading">BSc Computer Science</h3>
+            <p class="timeline__body">
+              Xi'an Jiaotong-Liverpool University. Core modules include computer
+              networks, distributed computing and database systems.
+            </p>
+          </li>
+          <li class="timeline__item">
+            <p class="timeline__period">2020 — 2023</p>
+            <h3 class="timeline__heading">High School Diploma</h3>
+            <p class="timeline__body">
+              Science track. First contact with programming through a Python
+              introductory course.
+            </p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===== Skills ===== -->
+    <section id="skills" class="section">
+      <div class="container">
+        <p class="section__kicker">03</p>
+        <h2 class="section__title">Skills</h2>
+        <div class="grid">
+          <article class="card">
+            <h3 class="card__title">Networking</h3>
+            <p class="card__body">Socket programming, TCP/UDP behaviour, packet capture and protocol analysis.</p>
+            <ul class="tags">
+              <li>Python sockets</li><li>Wireshark</li><li>DNS</li>
+            </ul>
+          </article>
+          <article class="card">
+            <h3 class="card__title">Distributed Computing</h3>
+            <p class="card__body">The MapReduce model, Hadoop Streaming jobs and Spark RDD pipelines.</p>
+            <ul class="tags">
+              <li>Hadoop</li><li>Spark</li><li>Linux</li>
+            </ul>
+          </article>
+          <article class="card">
+            <h3 class="card__title">Machine Learning</h3>
+            <p class="card__body">Feature preparation, model training and evaluation with Spark MLlib.</p>
+            <ul class="tags">
+              <li>MLlib</li><li>Pipelines</li><li>Evaluation</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Projects ===== -->
+    <section id="projects" class="section section--alt">
+      <div class="container">
+        <p class="section__kicker">04</p>
+        <h2 class="section__title">Projects</h2>
+        <div class="grid">
+          <article class="card">
+            <h3 class="card__title">Video Streaming over TCP and UDP</h3>
+            <p class="card__body">
+              A Python sender and receiver pair that streams encoded video frames,
+              with a length-prefixed TCP path and a chunked UDP path, plus measured
+              latency and throughput.
+            </p>
+            <ul class="tags"><li>Python</li><li>Sockets</li><li>OpenCV</li></ul>
+          </article>
+          <article class="card">
+            <h3 class="card__title">Word Count on Hadoop and Spark</h3>
+            <p class="card__body">
+              The same counting task implemented twice on one dataset, so that the
+              programming model and the execution time of both frameworks can be
+              compared directly.
+            </p>
+            <ul class="tags"><li>Hadoop Streaming</li><li>Spark RDD</li></ul>
+          </article>
+          <article class="card">
+            <h3 class="card__title">Income Prediction with MLlib</h3>
+            <p class="card__body">
+              A Spark MLlib pipeline that cleans categorical census data, trains a
+              logistic regression classifier and reports AUC, F1 and a confusion
+              matrix.
+            </p>
+            <ul class="tags"><li>Spark MLlib</li><li>Logistic Regression</li></ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Contact ===== -->
+    <section id="contact" class="section">
+      <div class="container">
+        <p class="section__kicker">05</p>
+        <h2 class="section__title">Contact</h2>
+        <div class="contact">
+          <p class="contact__lead">
+            The fastest way to reach me is email. I am also on GitHub, where the
+            source code for the projects above is kept.
+          </p>
+          <ul class="contact__list">
+            <!-- TODO: replace both links with your real addresses -->
+            <li><span class="facts__label">Email</span>
+              <a href="mailto:your.email@example.com">your.email@example.com</a></li>
+            <li><span class="facts__label">GitHub</span>
+              <a href="https://github.com/your-username">github.com/your-username</a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <!-- The year is filled in by main.js -->
+      <p>&copy; <span id="year">2026</span> Your Name. Built with plain HTML, CSS and JavaScript.</p>
+      <p><a href="#top">Back to top</a></p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
